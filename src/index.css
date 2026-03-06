@@ -1,0 +1,73 @@
+@import "tailwindcss";
+/* --- Hide horizontal scrollbar everywhere --- */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none; /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make the body pure black, full width, no scrollbars vertically */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  background-color: #000;
+  overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.popular {
+  margin-left: 15px;
+}
+.navBar {
+  top: 0;
+  left: 0;
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  width: 100%;
+  padding: 15px;
+}
+.buttonn {
+  margin: 10px;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.buttonn:hover {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.row {
+  width: 100%;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
