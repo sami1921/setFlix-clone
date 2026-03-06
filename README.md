@@ -14,6 +14,7 @@ A Netflix-inspired movie streaming UI built using frontend technologies.
 - HTML
 - CSS
 - JavaScript
+- react js
 
 ## Screenshots
 
